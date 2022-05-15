@@ -1,4 +1,3 @@
-# Engineering Exploration
 |Sl.No|Student Name|Student USN|Student Roll No.|
 |-----|------------|-----------|----------------|
 |1|Satvikraj Selar |01fe21bcs064|823|

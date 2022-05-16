@@ -29,6 +29,6 @@ be capable of carrying objects and giving alert while climbing steps.
 |Sl.No|Observations|References|Components|Image|
 |-----|------------|----------|----------|-----|
 |1|Stair Climbing Robot|https://create.arduino.cc/projecthub/genoxicjunga/stair-climbing-robot-767f85|Arduino,Bluetooth,DC Motor|![](https://hackster.imgix.net/uploads/attachments/1245436/_RX7GuLMXvU.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
-|2||||
+|2|Stair Climbing Robot|https://www.google.com/amp/s/thestempedia.com/project/diy-stair-climbing-robot/amp/|DC motor, BO wheel|
 |3||||
 |4||||

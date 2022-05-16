@@ -6,7 +6,7 @@
 |-----|--------|-------|---------|--------|----------|
 |1|What is the height of the steps to be climbed?|15 to 20cm|---|---|Yes|
 |2|What should be weight of the step climbing bot?|2-3kg|---|---|Yes|
-|3|Should it be automatic?|Automatic or Manually|Yes|---|---|
+|3|Should it be automatic?|semiautomatic|Yes|---|---|
 |4|What should be the size of the bot?|2x2x2 Feet|Yes|---|Yes|
 |5|Should the bot move only in one direction?|Yes|Yes|Yes|---|
 |6|What is the budget for the step climbing bot?|Within 5000|---|---|Yes|

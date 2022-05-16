@@ -22,7 +22,7 @@
 |16|Should it alert while climbing steps?|Alert on obstacles|---|---|Yes|
 |17|What should be the ground clearance for the step climbing bot?|10cm|---|---|Yes|
 # Problem Definition  
-A step climbing bot which is capable of climbing steps of height 15 - 20 cm, whose weight is around 2 - 3kg.The size of the bot should be 
+Design a step climbing bot which is capable of climbing steps of height 15 - 20 cm, whose weight is around 2 - 3kg.The size of the bot should be 
 2*2*2 feet . The bot should be aesthetically designed within the budget of 5000. The bot should be easy
 to carry and move with a constant speed, carrying a high capacity battery. The bot should work continuosly until the user needs. It should
 be capable of carrying objects and giving alert while climbing steps.

@@ -7,7 +7,7 @@
 |1|What is the height of the steps to be climbed?|15 to 20cm|---|---|Yes|
 |2|What should be weight of the step climbing bot?|2-3kg|---|---|Yes|
 |3|Should it be automatic?|semiautomatic|Yes|---|---|
-|4|What should be the size of the bot?|2x2x2 Feet|Yes|---|---|
+|4|What should be the size of the bot?|2ftx2ftx2ft|---|---|Yes|
 |5|Should the bot move only in one direction?|Yes|Yes|Yes|---|
 |6|What is the budget for the step climbing bot?|Within 5000|---|---|Yes|
 |7|Should the speed of the bot be constant?|Yes,it should be|Yes|---|---|
@@ -17,10 +17,10 @@
 |11|Should it carry objects?|Yes|Yes|Yes|---|
 |12|Should it consist a battery or should run on direct electricity?|It should work on both|Yes|Yes|---|
 |13|How long should the step climbing bot function?|Work Continously for 3 hours|---|---|Yes|
-|14|Should it alert while climbing steps?|Alert on obstacles|---|---|Yes|
+|14|Should it alert while climbing steps?|Alert on obstacles|---|Yes|---|
 |15|When should the bot alert?|After task completion|Yes|Yes|---| 
 # Problem Definition  
 Design a bot which is capable of climbing stairs of height 15 - 20 cm, whose weight is nearly around 2 - 3kg.The size of the bot should not exceed 
-2x2x2 feet . The bot should be aesthetically designed within the budget of 5000. The bot should be easy
-to carry and move with a constant speed, carrying a high capacity battery. The bot should work upto a span of 3 hours. It should
+2ftx2ftx2ft. The bot should be aesthetically pleasing and should be designed within the budget of Rs.5000.00 . The bot should be easy
+to carry and move with a constant speed, carrying a DC battery. The bot should work upto a span of 3 hours. It should
 be capable of carrying objects and should give alert after the completion of task.

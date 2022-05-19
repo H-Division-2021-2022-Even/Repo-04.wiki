@@ -20,7 +20,7 @@
 |14|Should it alert while climbing steps?|Alert on obstacles|---|Yes|---|
 |15|When should the bot alert?|After task completion|Yes|Yes|---| 
 # Problem Definition  
-Design a bot which is capable of climbing stairs of height 15 - 20 cm, whose weight is nearly around 2 - 3kg.The size of the bot should not exceed 
-2ftx2ftx2ft. The bot should be aesthetically pleasing and should be designed within the budget of Rs.5000.00 . The bot should be easy
+Design a bot which is capable of climbing stairs of height 15 - 20 cm, whose weight is nearly around 2 - 3kg. The size of the bot should not exceed 
+2ft x 2ft x 2ft. The bot should be aesthetically pleasing and should be designed within the budget of Rs.5000.00. The bot should be easy
 to carry and move with a constant speed, carrying a DC battery. The bot should work upto a span of 3 hours. It should
 be capable of carrying objects and should give alert after the completion of task.

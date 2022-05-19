@@ -3,7 +3,7 @@ Activity 1
 |Team 4|Function from User Perspective|Function from Designer Perspective|
 |------|------------------------------|----------------------------------|
 |1|Placing the bot near steps|Climbing steps|
-|2|To turn on the bot|Alerting on climbing steps|
+|2|To turn on the bot|Alerting on task completion|
 |3|Connecting bot to battery or giving direct electricity|Carrying Object|
 |4|Keeping eye on number of steps climbing|Moving with constant speed|
 |5|Carry the object|Battery should be capable to carry high voltage|
